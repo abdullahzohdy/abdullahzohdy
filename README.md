@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Abdullah Seifeldin Zohdy 👋
+**Electronics & Communication Engineering student | RTL/FPGA design & verification | Analog/RF**
 
-<!--
-**abdullahzohdy/abdullahzohdy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior ECE student at **Ain Shams University**, working across digital design, verification, hardware/PCB prototyping, and analog/RF simulation.
 
-Here are some ideas to get you started:
+## 🛠️ Core Focus & Tools
+- **Digital Design & Verification:** Verilog HDL, Xilinx Vivado, Siemens QuestaSim
+- **IC & Analog/RF:** Cadence Virtuoso
+- **Modeling & Scripting:** MATLAB/Simulink, C++, Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- **DSP48A1 Arithmetic Slice:** RTL design, QuestaSim verification, and Vivado synthesis targeting the Basys 3 board.
+- **SPI Slave with Single-Port RAM:** Protocol implementation with a self-checking testbench.
+- **4-Bit Transistor-Level ALU:** Designed, sized, and simulated in Cadence Virtuoso with transient analysis.
+
+## 🌱 Currently
+- Learning: *Digital IC Verification*
+
+## 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-zohdy-09102a365)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullah.zohdy10@gamil.com)
