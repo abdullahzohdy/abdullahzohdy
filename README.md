@@ -1,21 +1,21 @@
-# Hi, I'm Abdullah Seifeldin Zohdy 👋
+# Hi, I'm Abdullah Seifeldin Zohdy
 **Electronics & Communication Engineering student | RTL/FPGA design & verification | Analog/RF**
 
 Junior ECE student at **Ain Shams University**, working across digital design, verification, hardware/PCB prototyping, and analog/RF simulation.
 
-## 🛠️ Core Focus & Tools
+## Core Focus & Tools
 - **Digital Design & Verification:** Verilog HDL, Xilinx Vivado, Siemens QuestaSim
 - **IC & Analog/RF:** Cadence Virtuoso
 - **Modeling & Scripting:** MATLAB/Simulink, C++, Python
 
-## 📌 Projects
+##  Projects
 - **DSP48A1 Arithmetic Slice:** RTL design, QuestaSim verification, and Vivado synthesis targeting the Basys 3 board.
 - **SPI Slave with Single-Port RAM:** Protocol implementation with a self-checking testbench.
 - **4-Bit Transistor-Level ALU:** Designed, sized, and simulated in Cadence Virtuoso with transient analysis.
 
-## 🌱 Currently
+##  Currently
 - Learning: *Digital IC Verification*
 
-## 📫 Connect
+##  Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-zohdy-09102a365)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullah.zohdy10@gamil.com)
