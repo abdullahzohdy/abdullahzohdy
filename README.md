@@ -10,7 +10,7 @@ Junior ECE student at **Ain Shams University**, working across digital design, v
 
 ## Projects
 - [**DSP48A1 Arithmetic Slice**](https://github.com/abdullahzohdy/DSP48A1-Verilog): RTL design, QuestaSim verification, and Vivado synthesis with Basys 3 reference constraints.
-- **SPI Slave with Single-Port RAM:** Protocol implementation with a self-checking testbench.
+- [**SPI Slave with Single-Port RAM**](https://github.com/abdullahzohdy/SPI-Slave-RAM-Verilog): Verilog RTL protocol implementation, QuestaSim verification, and Vivado implementation with ILA debug core.
 - **4-Bit Transistor-Level ALU:** Designed, sized, and simulated in Cadence Virtuoso with transient analysis.
 
 ## Currently
