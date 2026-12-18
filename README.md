@@ -1,7 +1,7 @@
 # Hi, I'm Abdullah Seifeldin Zohdy
 **Electronics & Communication Engineering student | RTL/FPGA design & verification | Analog/RF**
 
-Junior ECE student at **Ain Shams University**, working across digital design, verification, hardware/PCB prototyping, and analog/RF simulation.
+Junior ECE student at **Ain Shams University**, working across digital design, verification, and analog/RF simulation.
 
 ## Core Focus & Tools
 - **Digital Design & Verification:** Verilog HDL, Xilinx Vivado, Siemens QuestaSim
