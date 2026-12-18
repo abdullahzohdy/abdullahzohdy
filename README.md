@@ -1,4 +1,4 @@
-# Hi, I'm Abdullah Seifeldin Zohdy
+# Abdullah Seifeldin Zohdy
 **Electronics & Communication Engineering student | RTL/FPGA design & verification | Analog/RF**
 
 Junior ECE student at **Ain Shams University**, working across digital design, verification, and analog/RF simulation.
