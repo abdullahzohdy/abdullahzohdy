@@ -14,7 +14,9 @@ Junior ECE student at **Ain Shams University**, working across digital design, v
 - **4-Bit Transistor-Level ALU:** Designed, sized, and simulated in Cadence Virtuoso with transient analysis.
 
 ## Currently
-- Learning: *Digital IC Verification*
+- Learning:
+*Digital IC Verification*
+*Fundamentals of Communication Systems*
 
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-zohdy-09102a365)
