@@ -8,14 +8,14 @@ Junior ECE student at **Ain Shams University**, working across digital design, v
 - **IC & Analog/RF:** Cadence Virtuoso
 - **Modeling & Scripting:** MATLAB/Simulink, C++, Python
 
-##  Projects
-- **DSP48A1 Arithmetic Slice:** RTL design, QuestaSim verification, and Vivado synthesis targeting the Basys 3 board.
+## Projects
+- [**DSP48A1 Arithmetic Slice**](https://github.com/abdullahzohdy/DSP48A1-Verilog): RTL design, QuestaSim verification, and Vivado synthesis with Basys 3 reference constraints.
 - **SPI Slave with Single-Port RAM:** Protocol implementation with a self-checking testbench.
 - **4-Bit Transistor-Level ALU:** Designed, sized, and simulated in Cadence Virtuoso with transient analysis.
 
-##  Currently
+## Currently
 - Learning: *Digital IC Verification*
 
-##  Connect
+## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-zohdy-09102a365)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullah.zohdy10@gamil.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullah.zohdy10@gmail.com)
